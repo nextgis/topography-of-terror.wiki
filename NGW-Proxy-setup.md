@@ -1,5 +1,6 @@
 For cross domain requests to NGW use proxy.
 
+```
 NGINX example:
 
 location /identify {
@@ -13,3 +14,4 @@ location /layers {
 location /sources {
 	proxy_pass http://serverNGW.com/api/resource;
 }
+```
